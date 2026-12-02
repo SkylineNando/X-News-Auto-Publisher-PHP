@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(config\.php|tokens\.json|tokens\.lock|tokens\.tmp)$">
+ Require all denied
+</FilesMatch>

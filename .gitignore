@@ -1,0 +1,8 @@
+config.php
+tokens.json
+tokens.lock
+tokens.tmp
+.env
+.env.*
+*.log
+vendor/
